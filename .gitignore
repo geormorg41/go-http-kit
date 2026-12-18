@@ -1,0 +1,8 @@
+# geormorg41/go-http-kit
+*.swp
+coverage/
+Thumbs.db
+dist/
+.vscode/
+bin/
+*.test
